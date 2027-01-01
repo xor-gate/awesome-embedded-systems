@@ -58,6 +58,7 @@ See also related lists:
 * https://www.embeddedrelated.com/
 * https://embeddedartistry.com/
 * [Bootlin Embedded Linux documentation](https://bootlin.com/docs/)
+* [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based URDF/MJCF/SDF/USDA/GLB 3D robot inspector and multi-engine closed-loop control simulator (PID, LQR, MPC, ADRC, Impedance) supporting 74 official robot models
 
 # Blogs and tutorials
 
